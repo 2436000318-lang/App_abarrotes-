@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda de Abarrotes Laura</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+    <!-- Enlace a Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" xintegrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <!-- Enlace a tu archivo CSS personalizado -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Barra de Navegación -->
+    <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid">
+            <div class="col-3">
+                <img src="img/abarrotes_logo.png" alt="Logo" class="logo">
+            </div>
+            <a class="navbar-brand" href="#inicio">EL ABARROTE CONECTADO</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#inicio">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#productos">Productos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contacto">Contacto</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link btn-custom" href="http://localhost/KED/Principal.php">Aplicación</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Sección de Inicio -->
+    <section id="inicio" class="hero-section">
+        <div class="container">
+            <h1 class="display-4 mb-4">¡Bienvenido a Tienda de Abarrotes Laura!</h1>
+            <p class="lead">Tu destino confiable para productos frescos y de calidad, directamente a tu hogar.</p>
+            <a href="#informacion" class="btn btn-primary btn-lg mt-3">Conoce    Más</a>
+        </div>
+    </section>
+
+    <div class="container my-5">
+        <!-- Información General de la Empresa -->
+        <section id="informacion" class="mb-5">
+            <h2 class="section-title">Sobre Nosotros</h2>
+            <p style="font-style: italic; color: #31572C;">En Tienda de Abarrotes Laura, nos dedicamos a ofrecer una experiencia de compra excepcional, combinando la frescura de los productos locales con la comodidad de un servicio cercano. Desde nuestros inicios, hemos cultivado una relación de confianza con nuestros clientes, convirtiéndonos en un pilar de la comunidad.</p>
+            <p>Nuestra aventura comenzó cuando decidimos tomar las riendas de un pequeño negocio local con el sueño de hacerlo crecer y convertirlo en un espacio útil para nuestra comunidad. Desde el inicio, nos propusimos mejorar la administración y reinvertir cada avance en ofrecer un mejor servicio y mayor variedad de productos.
+
+Comenzamos con una oferta básica, pero con mucho esfuerzo y compromiso fuimos ampliando el surtido: incorporamos frutas, verduras, productos de limpieza, granos, papelería, recargas, pagos de servicios y más. También implementamos nuevas formas de pago, incluyendo tarjetas y vales de despensa, así como servicios adicionales como depósitos, retiros y transferencias.
+
+Hoy somos una tienda que sigue creciendo, orgullosa de mantener una atención cercana y un trato personalizado. Cada día trabajamos para ser parte importante de la vida diaria de nuestras familias vecinas, combinando tradición, confianza y modernidad.
+
+</p>
+
+            <h3 class="mt-4">Nuestra Ubicación</h3>
+            <div class="row mb-4">
+                <div class="col-md-6">
+                    <img src="img/fachada.jpg" class="img-fluid rounded-corners" alt="Fachada de la Tienda Laura">
+                </div>
+                <div class="col-md-6">
+                    <p>Encuéntranos en:</p>
+                    <address>
+                        <strong>Tienda de Abarrotes Laura</strong><br>
+                        Av. San Antonio #210<br>
+                        Fraccionamiento Felipe González.<br>
+                        Teléfono: (+52) 392 121 24 34
+                    </address>
+                    <p>Estamos abiertos de lunes a sábado, de 7:00 AM a 10:30 PM. Horario Corrido</p>
+                     <div class="col-md-12">
+                        <a href="https://www.google.com/maps/place/22%C2%B013'13.7%22N+102%C2%B010'08.1%22W/@22.2202699,-102.1689851,17.33z/data=!4m4!3m3!8m2!3d22.2204847!4d-102.168907?hl=es&entry=ttu&g_ep=EgoyMDI1MDgwNC4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">
+                        <img src="img/ubicacion.png" class="img-fluid rounded-corners" alt="Fachada de la Tienda Laura" style="cursor: pointer;">
+                        </a>
+                     </div>
+                </div>
+                <hr>
+                <br>
+                
+           
+
+            <div class="row mb-4">
+                <div class="col-md-4">
+                    <img src="img/interior1.jpg" class="img-fluid rounded-corners" alt="Interior de la Tienda Laura">
+                </div>
+                <div class="col-md-4">
+                    <img src="img/logo2.png" class="img-fluid rounded-corners" alt="Interior de la Tienda Laura">
+                </div>
+                <div class="col-md-4">
+                    <img src="img/interior3.jpg" class="img-fluid rounded-corners" alt="Productos frescos en la Tienda Laura">
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-4">
+                    <img src="img/interior2.jpg" class="img-fluid rounded-corners" alt="Pasillo de abarrotes en la Tienda Laura">
+                </div>
+                <div class="col-md-4">
+                    <img src="img/KED.png" class="img-fluid rounded-corners" alt="Caja registradora de la Tienda Laura">
+                </div>
+                <div class="col-md-4">
+                    <img src="img/personal.jpg" class="img-fluid rounded-corners" alt="Personal amable de la Tienda Laura">
+                </div>
+            </div>
+        </section>
+
+        <!-- Misión, Visión, Valores y Política de Calidad -->
+        <section id="mvp" class="mb-5">
+            <h2 class="section-title">Nuestra Filosofía</h2>
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <div class="card h-100">
+                        <div class="card-header">
+                            <h3 class="h5 mb-0">Misión</h3>
+                        </div>
+                        <div class="card-body">
+                            <p class="card-text">Ser una de las mejores tiendas de la zona cubriendo todas las necesidades diarias de nuestros 	clientes respecto al giro de abarrotes de alta calidad y precios justos.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="card h-100">
+                        <div class="card-header">
+                            <h3 class="h5 mb-0">Visión</h3>
+                        </div>
+                        <div class="card-body">
+                            <p class="card-text">Somos la tienda más grande, mejor reconocida y mejor surtida de toda la comunidad, fortalecida económicamente, con la mejor atención al cliente y un equipo de trabajo comprometido.   </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-12 mb-4">
+                    <div class="card h-100">
+                        <div class="card-header">
+                            <h3 class="h5 mb-0">Valores Organizacionales</h3>
+                        </div>
+                        <div class="card-body">
+                            <ul class="list-unstyled">
+                                <li><strong>Integridad:</strong> Actuamos con honestidad y transparencia en todas nuestras operaciones.</li>
+                                <li><strong>Calidad:</strong> Nos comprometemos a ofrecer solo los mejores productos a nuestros clientes.</li>
+                                <li><strong>Servicio al Cliente:</strong> La satisfacción de nuestros clientes es nuestra máxima prioridad.</li>
+                                <li><strong>Comunidad:</strong> Apoyamos a productores locales y participamos activamente en el desarrollo de nuestro entorno.</li>
+                                <li><strong>Innovación:</strong> Buscamos constantemente nuevas formas de mejorar nuestros productos y servicios.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-12 mb-4">
+                    <div class="card h-100">
+                        <div class="card-header">
+                            <h3 class="h5 mb-0">Política de Calidad</h3>
+                        </div>
+                        <div class="card-body">
+                            <p class="card-text">En Tienda de Abarrotes Laura, estamos comprometidos con la mejora continua de nuestros procesos y la satisfacción de nuestros clientes, garantizando la frescura, seguridad e higiene de todos nuestros productos. Cumplimos con todas las normativas aplicables y capacitamos a nuestro personal para mantener los más altos estándares de servicio.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <h3 class="mt-4">Estadísticas de Satisfacción</h3>
+            <table class="table table-bordered table-striped table-custom">
+                <thead>
+                    <tr>
+                        <th>Aspecto</th>
+                        <th>Porcentaje de Satisfacción</th>
+                        <th>Comentarios Destacados</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Calidad de Productos</td>
+                        <td>98%</td>
+                        <td>"Siempre encuentro productos frescos y de buena calidad."</td>
+                    </tr>
+                    <tr>
+                        <td>Atención al Cliente</td>
+                        <td>100%</td>
+                        <td>"El personal es muy amable y servicial."</td>
+                    </tr>
+                    <tr>
+                        <td>Variedad de Productos</td>
+                        <td>90%</td>
+                        <td>"Tienen de todo, desde lo básico hasta cosas más específicas."</td>
+                    </tr>
+                    <tr>
+                        <td>Limpieza y Orden</td>
+                        <td>97%</td>
+                        <td>"La tienda siempre está impecable."</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3 class="mt-4">Nuestros Logros Recientes</h3>
+            <ol>
+                <li>Implementación de un nuevo sistema de inventario para mayor eficiencia.</li>
+                <li>Ampliación de la sección de productos orgánicos.</li>
+                <li>Reconocimiento como "Negocio del Año" por la Cámara de Comercio local.</li>
+                <li>Lanzamiento de nuestro programa de lealtad para clientes frecuentes.</li>
+                <li>Reducción del 15% en el desperdicio de alimentos gracias a nuevas prácticas.</li>
+            </ol>
+        </section>
+        <br>
+
+        <hr>
+    <footer class="footer">
+        <div class="container">
+            <a href="index.html" class="text-decoration-none" style="color: var(--color-dark-green);">Volver al Inicio</a>
+        </div>
+    </footer>|
+        <hr>
+        <!-- Sección de Productos -->
+        <section id="productos" class="my-5">
+            <h2 class="section-title">Nuestros Productos</h2>
+            <p style="font-style: italic; color: #555;">Descubre la amplia variedad de productos frescos y de despensa que Tienda Laura tiene para ofrecerte. Nos esforzamos por seleccionar solo lo mejor para tu hogar.</p>
+            <p>Desde frutas y verduras de temporada, hasta productos lácteos, carnes, panadería y una extensa sección de abarrotes, tenemos todo lo que necesitas para tu día a día. Trabajamos con proveedores locales para asegurar la frescura y apoyar la economía de nuestra región. Además, estamos constantemente ampliando nuestro catálogo para incluir opciones más saludables y especializadas, siempre pensando en las necesidades de nuestros clientes.</p>
+
+            <h3 class="mt-4">Categorías Destacadas</h3>
+            <div class="row row-cols-1 row-cols-md-3 g-4 mb-4">
+                <div class="col">
+                    <div class="card h-100">
+                        <img src="img/frutasverduras.jpg" class="card-img-top rounded-corners" alt="Frutas y Verduras">
+                        <div class="card-body">
+                            <h4 class="card-title h5">Frutas y Verduras Frescas</h4>
+                            <p class="card-text">Selección diaria de los campos a tu mesa. Productos orgánicos y de temporada disponibles.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100">
+                        <img src="img/carnesfrias.jpg" class="card-img-top rounded-corners" alt="Lácteos y Carnes">
+                        <div class="card-body">
+                            <h4 class="card-title h5">Lácteos y Carnes de Calidad</h4>
+                            <p class="card-text">Leche, quesos, yogures y cortes de carne fresca para tus comidas diarias.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100">
+                        <img src="img/abarrotes.jpg" class="card-img-top rounded-corners" alt="Abarrotes General">
+                        <div class="card-body">
+                            <h4 class="card-title h5">Abarrotes y Despensa</h4>
+                            <p class="card-text">Todo lo esencial para tu despensa: cereales, pastas, enlatados, aceites y más.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100">
+                        <img src="img/pan.jpg" class="card-img-top rounded-corners" alt="Panadería">
+                        <div class="card-body">
+                            <h4 class="card-title h5">Panadería y Repostería</h4>
+                            <p class="card-text">Pan fresco horneado diariamente y deliciosos postres para endulzar tu día.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100">
+                        <img src="img/bebidas.jpg" class="card-img-top rounded-corners" alt="Bebidas">
+                        <div class="card-body">
+                            <h4 class="card-title h5">Bebidas y Refrescos</h4>
+                            <p class="card-text">Agua, jugos naturales, refrescos y opciones para cada gusto.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100">
+                        <img src="img/limpieza.png" class="card-img-top rounded-corners" alt="Limpieza del Hogar">
+                        <div class="card-body">
+                            <h4 class="card-title h5">Productos de Limpieza</h4>
+                            <p class="card-text">Todo lo necesario para mantener tu hogar limpio y reluciente.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <h3 class="mt-4">Ofertas de la Semana</h3>
+            <ul class="list-group list-group-flush">
+                <li class="list-group-item">Manzanas Rojas - $25/kg (antes $35/kg)</li>
+                <li class="list-group-item">Leche Entera 1L - 2x1 en la compra de 2 unidades</li>
+                <li class="list-group-item">Cereal de Maíz - 20% de descuento</li>
+                <li class="list-group-item">Detergente Líquido 2L - Gratis en la compra de $200 en productos de limpieza</li>
+                <li class="list-group-item">Pan de Caja Integral - Llévalo por solo $30</li>
+            </ul>
+
+            <h3 class="mt-4">Productos más Vendidos</h3>
+            <table class="table table-bordered table-striped table-custom">
+                <thead>
+                    <tr>
+                        <th>Producto</th>
+                        <th>Descripción</th>
+                        <th>Precio (MXN)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Huevos Frescos (docena)</td>
+                        <td>Huevos de gallina de libre pastoreo, frescos del día.</td>
+                        <td>$45.00</td>
+                    </tr>
+                    <tr>
+                        <td>Tortillas de Maíz (kg)</td>
+                        <td>Tortillas de maíz nixtamalizado, hechas a mano.</td>
+                        <td>$18.00</td>
+                    </tr>
+                    <tr>
+                        <td>Frijol Negro (kg)</td>
+                        <td>Frijol negro de alta calidad, ideal para guisos tradicionales.</td>
+                        <td>$30.00</td>
+                    </tr>
+                    <tr>
+                        <td>Arroz Blanco (kg)</td>
+                        <td>Arroz de grano largo, perfecto para acompañar cualquier platillo.</td>
+                        <td>$22.00</td>
+                    </tr>
+                    <tr>
+                        <td>Aceite Vegetal (900ml)</td>
+                        <td>Aceite de cocina multiusos, ideal para freír y guisar.</td>
+                        <td>$40.00</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <br>
+
+        <hr>
+    <footer class="footer">
+        <div class="container">
+            <a href="index.html" class="text-decoration-none" style="color: var(--color-dark-green);">Volver al Inicio</a>
+        </div>
+    </footer>|
+        <hr>
+
+        <!-- Sección de Contacto -->
+        <section id="contacto" class="my-5">
+            <h2 class="section-title">Contáctanos</h2>
+            <p style="font-style: italic; color: #555;">¿Tienes alguna pregunta, sugerencia o necesitas ayuda? No dudes en contactarnos. Estamos aquí para servirte.</p>
+            <p>Puedes enviarnos un mensaje a través del formulario de contacto, llamarnos por teléfono o visitarnos directamente en nuestra tienda. Nuestro equipo estará encantado de atenderte y resolver cualquier duda que puedas tener. Valoramos mucho tu opinión, ya que nos ayuda a mejorar continuamente nuestros servicios y la calidad de nuestros productos.</p>
+
+            <div class="row mb-4">
+                <div class="col-md-6">
+                    <h3 class="mt-4">Envíanos un Mensaje</h3>
+                    <form>
+                        <div class="mb-3">
+                            <label for="nombre" class="form-label">Nombre Completo</label>
+                            <input type="text" class="form-control" id="nombre" placeholder="Tu nombre" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Correo Electrónico</label>
+                            <input type="email" class="form-control" id="email" placeholder="tu.correo@ejemplo.com" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="asunto" class="form-label">Asunto</label>
+                            <input type="text" class="form-control" id="asunto" placeholder="Asunto del mensaje" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="mensaje" class="form-label">Mensaje</label>
+                            <textarea class="form-control" id="mensaje" rows="5" placeholder="Escribe tu mensaje aquí..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Enviar Mensaje</button>
+                    </form>
+                </div>
+                <div class="col-md-6">
+                    <h3 class="mt-4">Nuestra Información de Contacto</h3>
+                    <ul class="list-unstyled">
+                        <li><strong>Teléfono:</strong> (+52) 392-158-32-05</li>
+                        <li><strong>Email:</strong> abarroteslaura@gmail.com</li>
+                        <li><strong>Dirección:</strong> Av. San Antonio #210, Fraccionamiento Felipe González, Cod. Postal 20604</li>
+                        <li><strong>Horario:</strong> Lunes a Domingo: 7:30 AM - 10:30 PM HORARIO CORRIDO</li>
+                        <li><strong>Redes Sociales:</strong>
+                            <a href="#" class="text-decoration-none me-2" style="color: var(--color-dark-green);">Facebook</a>
+                            <a href="#" class="text-decoration-none me-2" style="color: var(--color-dark-green);">Instagram</a>
+                            <a href="#" class="text-decoration-none" style="color: var(--color-dark-green);">WhatsApp</a>
+                        </li>
+                    </ul>
+
+                   
+                    <!-- Sustituye el bloque de imágenes por este -->
+                            <div class="mt-4">
+                                <div class="social-contact">
+                                    <div class="icon-circle instagram">
+                                        <i class="fab fa-instagram"></i>
+                                    </div>
+                                    <div class="username">@abarrotes_laura</div>
+                                </div>
+
+                                <div class="social-contact">
+                                    <div class="icon-circle twitter">
+                                        <i class="fab fa-twitter"></i>
+                                    </div>
+                                    <div class="username">@abarrotes_laura</div>
+                                </div>
+
+                                <div class="social-contact">
+                                    <div class="icon-circle facebook">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </div>
+                                    <div class="username">ABARROTES LAURA</div>
+                                </div>
+
+                                <div class="social-contact">
+                                    <div class="icon-circle whatsapp">
+                                        <i class="fab fa-whatsapp"></i>
+                                    </div>
+                                    <div class="username">+52 392 121 2434</div>
+                                </div>
+                            </div>
+                    <div class="mt-4">
+                        <h3>Horario de Atención</h3>
+                        <p>Lunes a Domingo: 7:30 AM - 10:30 PM </p>
+                        <p>HORARIO CORRIDO</p>
+                    </div>  
+                </div>
+            </div>
+            <h3 class="mt-4">Preguntas Frecuentes</h3>
+            <ul class="list-unstyled">
+                <li><strong>¿Realizan entregas a domicilio?</strong> Sí, ofrecemos servicio de entrega a domicilio en un radio de 5 km. Consulta nuestras tarifas.</li>
+                <li><strong>¿Aceptan pagos con tarjeta?</strong> Sí, aceptamos tarjetas de crédito y débito, además de efectivo.</li>
+                <li><strong>¿Tienen productos para personas con dietas especiales?</strong> Estamos ampliando nuestra sección de productos sin gluten, orgánicos y veganos. Pregunta a nuestro personal.</li>
+            </ul>
+        </section>
+    </div>
+
+    <!-- Pie de Página -->
+    <footer class="footer" style="background-color: #31572C;">
+        <div class="container">
+            <p>&copy; 2025 El Abarrote Conectado. Todos los derechos reservados.</p>
+            <p>Desarrollado por: Fernanda Katzeni Barrales López, Emmanuel López Castillo y Dulce Yoselyn Pérez Martínez // Grupo y carrera: DSM 3° B</p>
+            <a href="index.html" class="text-decoration-none" style="color: var(--color-light-brown);">Volver al Inicio</a>
+        </div>
+    </footer>
+
+    <!-- Enlace a Bootstrap JS (Bundle con Popper) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" xintegrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>

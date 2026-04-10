@@ -1,0 +1,177 @@
+
+        /* Estilos personalizados para la paleta de colores */
+        :root {
+            --color-light-green: #96B072;
+            --color-medium-green: #5F7D3E;
+            --color-dark-green: #3F5229;
+            --color-brown: #6B4E32;
+            --color-beige: #cbc8bb;
+            --color-text-dark: #333;
+            --color-text-light: #f8f9fa;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--color-beige);
+            color: var(--color-text-dark);
+        }
+
+        .navbar {
+            background-color: var(--color-dark-green);
+        }
+
+        .navbar-brand, .nav-link {
+            color: var(--color-text-light) !important;
+        }
+
+        .nav-link:hover {
+            color: var(--color-light-green) !important;
+        }
+
+        .hero-section {
+            background-color: var(--color-medium-green);
+            color: var(--color-text-light);
+            padding: 80px 0;
+            text-align: center;
+            border-bottom-left-radius: 15px;
+            border-bottom-right-radius: 15px;
+        }
+
+        .section-title {
+            color: var(--color-dark-green);
+            margin-bottom: 30px;
+            border-bottom: 2px solid var(--color-light-green);
+            padding-bottom: 10px;
+        }
+
+        .card {
+            border: none;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.2s;
+            background-color: var(--color-text-light);
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card-header {
+            background-color: var(--color-light-green);
+            color: var(--color-text-light);
+            border-top-left-radius: 10px;
+            border-top-right-radius: 10px;
+        }
+
+        .btn-primary {
+            background-color: var(--color-dark-green);
+            border-color: var(--color-dark-green);
+            border-radius: 8px;
+            transition: background-color 0.2s;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--color-medium-green);
+            border-color: var(--color-medium-green);
+        }
+
+        .footer {
+            background-color: var(--color-light-green);
+            color: var(--color-text-light);
+            padding: 20px 0;
+            text-align: center;
+            margin-top: 50px;
+            border-top-left-radius: 15px;
+            border-top-right-radius: 15px;
+        }
+
+        /* Estilos para las imágenes */
+        .img-fluid.rounded-corners {
+            border-radius: 10px; /* Aplica bordes redondeados a las imágenes */
+            margin-bottom: 15px;
+        }
+        .img-uniforme {
+            width: 100%;
+            max-width: 400px;
+            height: 300px;
+            object-fit: cover; /* Para recortar sin deformar */
+            border-radius: 8px; /* opcional si quieres esquinas redondeadas */
+        }
+        /* Estilos para la tabla */
+        .table-custom {
+            background-color: var(--color-text-light);
+            border-radius: 10px;
+            overflow: hidden; /* Asegura que los bordes redondeados se apliquen al contenido */
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+
+        .table-custom th {
+            background-color: var(--color-light-green);
+            color: var(--color-text-light);
+            border-bottom: none;
+        }
+
+        .table-custom td {
+            border-top: 1px solid var(--color-beige);
+        }
+
+        .form-control {
+            border-radius: 8px;
+            border: 1px solid var(--color-light-green);
+        }
+
+        .form-control:focus {
+            border-color: var(--color-medium-green);
+            box-shadow: 0 0 0 0.25rem rgba(95, 125, 62, 0.25); /* Color de enfoque basado en medium-green */
+        }
+        .logo {
+        height: 50px;
+        }
+    .social-contact {
+        display: flex;
+        align-items: center;
+        background: #f1f1f1;
+        border-radius: 50px;
+        padding: 10px 20px;
+        margin-bottom: 15px;
+        transition: transform 0.2s ease;
+    }
+
+    .social-contact:hover {
+        transform: scale(1.03);
+    }
+
+    .icon-circle {
+        width: 45px;
+        height: 45px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-size: 20px;
+        margin-right: 15px;
+        flex-shrink: 0;
+    }
+
+        .instagram {
+            background: radial-gradient(circle at 30% 30%, #feda75, #d62976, #962fbf, #4f5bd5);
+        }
+
+        .twitter {
+            background-color: #1da1f2;
+        }
+
+        .facebook {
+            background-color: #1877f2;
+        }
+
+        .whatsapp {
+            background-color: #25d366;
+        }
+
+        .username {
+            font-weight: 600;
+            color: #333;
+            font-size: 16px;
+        }
